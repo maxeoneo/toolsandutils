@@ -3,17 +3,22 @@
 # adapt mac command to linux command
 alias nproc="sysctl -n hw.logicalcpu"
 
-# brew update
+# update & upgrades
 alias brewUpdate="brew update; brew upgrade"
+alias upgradeOhMyZsh="~/.oh-my-zsh/tools/upgrade.sh"
 
 # commands
+alias gw="./gradlew"
 alias adbForward="adb forward tcp:54000 tcp:54000; adb forward tcp:9517 tcp:9517; curl localhost:9517/status"
 alias clearDownloads="rm -rf ~/Downloads/*"
-alias runOldWebapp="cd ~/git/webapp; npm start"
-alias runWebapp2018="cd ~/git/webapp2018/nginx/mac/; ./start-nginx.sh; cd ../..;  npm start -- --configuration=android"
-alias upgradeOhMyZsh="~/.oh-my-zsh/tools/upgrade.sh"
 alias restartAdbServer="adb kill-server && adb start-server"
-
 alias runAvdPixel5="emulator -avd Pixel_5_API_33"
 
-alias gw="./gradlew"
+# tado
+alias runOldWebapp="cd ~/git/webapp; npm start"
+alias runWebapp2018="cd ~/git/webapp2018/nginx/mac/; ./start-nginx.sh; cd ../..;  npm start -- --configuration=android"
+alias refreezeArchUnit="rm -r tadoandroid/build/tmp/compileTadoRelease* && gw testArchitectureLocally -Parchunit.refreeze=true"
+
+
+
+
