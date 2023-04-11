@@ -1,29 +1,14 @@
 # change directory
-# alias pimpl="cd ~/git/pimplapps"
 
 # adapt mac command to linux command
 alias nproc="sysctl -n hw.logicalcpu"
 
-# run scripts
-# alias build="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/runBuildUser.sh"
-# alias buildDocs="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/runBuildDocumentation.sh"
-# alias scpf="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/scpFrom.sh"
-# alias scpt="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/scpTo.sh"
-# alias uselan="sudo ~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/useLanForJenkinsAndGit.sh"
-# alias runDocker="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/runDockerMashine.sh"
-# alias adb="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/runAdb.sh"
-# alias pullAll="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/pullMobileappsTestolibAndToolbox.sh"
-# alias adbUnlock="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/unlockAndroidDevice.sh"
-# alias adbWriteText="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/writeTextOnAndroidDevice.sh"
-# alias adbDoQAClientWizard="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/doQAClientWizard.sh"
-# alias cpLibz="~/OneDrive\ -\ Testo\ SE\ und\ Co.\ KGaA/scripts/cpLibz.sh"
-alias deleteQaclientData="~/git/pimplapps/mobileapps/configure/scripts/bash/qaclient_delete_data.sh"
-alias adbForward="adb forward tcp:54000 tcp:54000; adb forward tcp:9517 tcp:9517; curl localhost:9517/status"
+# brew update
+alias brewUpdate="brew update; brew upgrade"
 
 # commands
+alias adbForward="adb forward tcp:54000 tcp:54000; adb forward tcp:9517 tcp:9517; curl localhost:9517/status"
 alias clearDownloads="rm -rf ~/Downloads/*"
-# alias portUpdate="sudo port selfupdate; sudo port upgrade outdated"
-alias brewUpdate="brew update; brew upgrade"
 alias runOldWebapp="cd ~/git/webapp; npm start"
 alias runWebapp2018="cd ~/git/webapp2018/nginx/mac/; ./start-nginx.sh; cd ../..;  npm start -- --configuration=android"
 alias upgradeOhMyZsh="~/.oh-my-zsh/tools/upgrade.sh"
