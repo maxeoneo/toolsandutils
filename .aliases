@@ -16,7 +16,7 @@ alias restartAdbServer="adb kill-server && adb start-server"
 alias clockResetOnOverAdb="adb shell su root date $(date +%m%d%H%M%Y.%S)"
 alias runAvdPixel5="emulator -avd Pixel_5_API_33"
 
-
+# file system
 alias clearDownloads="rm -rf ~/Downloads/*"
 
 # tado
