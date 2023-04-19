@@ -7,12 +7,17 @@ alias nproc="sysctl -n hw.logicalcpu"
 alias brewUpdate="brew update; brew upgrade"
 alias upgradeOhMyZsh="~/.oh-my-zsh/tools/upgrade.sh"
 
-# commands
+# gradle
 alias gw="./gradlew"
+
+# adb & Android
 alias adbForward="adb forward tcp:54000 tcp:54000; adb forward tcp:9517 tcp:9517; curl localhost:9517/status"
-alias clearDownloads="rm -rf ~/Downloads/*"
 alias restartAdbServer="adb kill-server && adb start-server"
+alias clockResetOnOverAdb="adb shell su root date $(date +%m%d%H%M%Y.%S)"
 alias runAvdPixel5="emulator -avd Pixel_5_API_33"
+
+
+alias clearDownloads="rm -rf ~/Downloads/*"
 
 # tado
 alias runOldWebapp="cd ~/git/webapp; npm start"
