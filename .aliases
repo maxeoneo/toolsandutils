@@ -24,6 +24,9 @@ alias runOldWebapp="cd ~/git/webapp; npm start"
 alias runWebapp2018="cd ~/git/webapp2018/nginx/mac/; ./start-nginx.sh; cd ../..;  npm start -- --configuration=android"
 alias refreezeArchUnit="rm -r tadoandroid/build/tmp/compileTadoRelease* && gw testArchitectureLocally -Parchunit.refreeze=true"
 
+# aws
+alias setAwsDefaultProfileMobileTadoAdmin="export AWS_DEFAULT_PROFILE=Mobile-Tado-AdministratorAccess"
+alias loginAwsSso="aws sso login --sso-session SSO"
 
 
 
