@@ -15,5 +15,5 @@ else
     git tag $1 HEAD
 
     # push new tag
-    it push origin $1
+    git push origin $1
 fi
