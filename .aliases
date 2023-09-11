@@ -29,5 +29,5 @@ alias refreezeArchUnit="rm -r tadoandroid/build/tmp/compileTadoRelease* && gw te
 alias setAwsDefaultProfileMobileTadoAdmin="export AWS_DEFAULT_PROFILE=Mobile-Tado-AdministratorAccess"
 alias loginAwsSso="aws sso login --sso-session SSO"
 
-
-
+# git
+alias update-distribute_heatinginstallationteam-tag="~/git/maxeoneo/toolsandutils/git_scripts/update_tag_to_current_head.sh distribute_heatinginstallationteam"
