@@ -1,0 +1,4 @@
+# find in fs
+findInAllFiles() {
+    grep -Rnw "$1" -e "$2"
+}
