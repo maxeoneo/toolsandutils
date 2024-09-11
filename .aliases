@@ -26,8 +26,13 @@ alias runWebapp2018="cd ~/git/webapp2018/nginx/mac/; ./start-nginx.sh; cd ../..;
 alias refreezeArchUnit="rm -r tadoandroid/build/tmp/compileTadoRelease* && gw testArchitectureLocally -Parchunit.refreeze=true"
 
 # aws
-alias setAwsDefaultProfileMobileTadoAdmin="export AWS_DEFAULT_PROFILE=Mobile-Tado-AdministratorAccess"
+alias awsDefaultProfileMobileTadoAdmin="export AWS_DEFAULT_PROFILE=Mobile-Tado-AdministratorAccess"
+
 alias loginAwsSso="aws sso login --sso-session SSO"
 
 # git
 alias update-distribute_heatinginstallationteam-tag="~/git/maxeoneo/toolsandutils/git_scripts/update_tag_to_current_head.sh distribute_heatinginstallationteam"
+
+# java version
+alias setJava11="sdk default java 11.0.23-amzn"
+alias setJava17="sdk default java 17.0.10-amzn"
