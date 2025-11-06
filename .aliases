@@ -23,7 +23,8 @@ alias clearDownloads="rm -rf ~/Downloads/*"
 # tado
 alias runOldWebapp="cd ~/git/webapp; npm start"
 alias runWebapp2018="cd ~/git/webapp2018/nginx/mac/; ./start-nginx.sh; cd ../..;  npm start -- --configuration=android"
-alias refreezeArchUnit="rm -r tadoandroid/build/tmp/compileTadoRelease* && gw testArchitectureLocally -Parchunit.refreeze=true"
+alias refreezeArchUnitClean="rm -r tadoandroid/build/tmp/compileRelease* && gw testArchitectureLocally -Parchunit.refreeze=true"
+alias refreezeArchUnit="gw testArchitectureLocally -Parchunit.refreeze=true"
 
 # aws
 alias awsDefaultProfileMobileTadoAdmin="export AWS_DEFAULT_PROFILE=Mobile-Tado-AdministratorAccess"
