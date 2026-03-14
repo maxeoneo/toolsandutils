@@ -3,6 +3,9 @@
 # adapt mac command to linux command
 alias nproc="sysctl -n hw.logicalcpu"
 
+# simple commands
+alias o="xdg-open"
+
 # update & upgrades
 alias brewUpdate="brew update; brew upgrade"
 alias upgradeOhMyZsh="~/.oh-my-zsh/tools/upgrade.sh"
