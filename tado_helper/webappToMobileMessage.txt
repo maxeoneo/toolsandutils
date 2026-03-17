@@ -1,0 +1,4 @@
+Use this command to call a webappToMobile message from within the chrome inspector console:
+
+webToMobile.postMessage('{"name": "startEnodeLinkFlow", "payload": { "linkToken": "abc"} }')
+webToMobile.postMessage('{"name": "setGeofencing", "payload": { "enable":true }}')
