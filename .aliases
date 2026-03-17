@@ -14,7 +14,6 @@ alias upgradeOhMyZsh="~/.oh-my-zsh/tools/upgrade.sh"
 alias gw="./gradlew"
 alias lint="gw lint"
 alias detekt="gw detekt"
-alias test="gw test"
 alias checkBuild="gw detekt -q --warning-mode none && gw lint -q --warning-mode none && gw test -q --warning-mode none"
 
 # adb & Android
